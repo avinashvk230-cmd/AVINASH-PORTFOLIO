@@ -1,0 +1,19 @@
+h1 {
+    color: blue;
+}
+
+p {
+    color: rgb(165, 42, 118);
+
+    h2 {
+        color: darkcyan;
+    }
+}
+
+li {
+    color: red;
+}
+
+li1 {
+    color: green;
+}
